@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download Offline Report Card for Windows x64. Install or update the desktop app for managing school scores and report cards.">
+  <meta name="theme-color" content="#0e2a47">
+  <title>Download Offline Report Card for Windows</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #0e2a47;
+      --blue: #2f6fb5;
+      --text: #172d44;
+      --muted: #4d6277;
+      --line: #dce5ef;
+      --paper: #f4f8fc;
+      font: 100%/1.55 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: white;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 1.5rem; }
+    body { margin: 0; }
+    a { color: #225c9a; text-underline-offset: .22em; }
+    a:hover { color: var(--navy); }
+    a:focus-visible, summary:focus-visible {
+      outline: 3px solid #3984d5;
+      outline-offset: 4px;
+      border-radius: 3px;
+    }
+    .wrap { width: min(70rem, calc(100% - 3rem)); margin-inline: auto; }
+    .masthead { border-bottom: 1px solid var(--line); }
+    .masthead .wrap, .footer .wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .8rem 2rem;
+      padding-block: 1rem;
+    }
+    .brand { display: inline-flex; align-items: center; gap: .7rem; color: var(--navy); text-decoration: none; font-weight: 750; }
+    .brand-mark { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: .55rem; background: var(--blue); color: white; font-size: .82rem; letter-spacing: -.04em; }
+    nav { display: flex; flex-wrap: wrap; gap: .55rem 1.35rem; font-size: .92rem; }
+    nav a { color: var(--text); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .hero {
+      background: radial-gradient(ellipse at 84% 8%, #265d96 0, transparent 55%), var(--navy);
+      color: white;
+      padding-block: clamp(3.1rem, 8vw, 6.4rem);
+    }
+    .hero .wrap { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(17rem, 1fr); align-items: center; gap: clamp(2rem, 6vw, 5rem); }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { font-size: clamp(2.65rem, 6.2vw, 5rem); line-height: 1.02; letter-spacing: -.055em; max-width: 11ch; margin-bottom: 1.25rem; }
+    .lead { max-width: 35rem; color: #e0ecfa; font-size: clamp(1rem, 2vw, 1.2rem); margin-bottom: 1.7rem; }
+    .download-row { display: flex; align-items: center; flex-wrap: wrap; gap: .85rem 1.2rem; }
+    .download {
+      display: inline-flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 3rem;
+      padding: .72rem 1.15rem;
+      border-radius: .6rem;
+      background: #f2f7fe;
+      color: var(--navy);
+      font-weight: 750;
+      text-decoration: none;
+    }
+    .download:hover { color: var(--navy); background: #dcecff; }
+    .hero .all-releases { color: #edf5ff; font-size: .95rem; }
+    .hero a:focus-visible { outline-color: #bbdbff; }
+    .installer {
+      min-width: 0;
+      border: 1px solid #8bb6e351;
+      border-radius: 1.05rem;
+      padding: clamp(1.2rem, 3vw, 1.9rem);
+      background: #0c2541aa;
+      box-shadow: 0 .85rem 2.4rem #081f3855;
+    }
+    .file-mark {
+      margin-bottom: 1.05rem;
+      display: grid;
+      place-items: center;
+      width: 3.75rem;
+      height: 4.3rem;
+      color: #cce5ff;
+      background: #3975b46b;
+      border: 1px solid #8bb6e36f;
+      border-radius: .65rem;
+      font-size: .88rem;
+      font-weight: 750;
+      letter-spacing: .035em;
+    }
+    .installer h2 { font-size: 1.33rem; line-height: 1.28; margin-bottom: .35rem; }
+    .installer p { margin-bottom: .8rem; color: #d7e8fa; overflow-wrap: anywhere; }
+    .details { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: .45rem 1rem; border-top: 1px solid #8bb6e351; margin: 0; padding-top: .85rem; font-size: .95rem; }
+    .details dt { color: #bfd7ee; }
+    .details dd { margin: 0; }
+    [hidden] { display: none !important; }
+    .releases-status { margin: .85rem 0 0; font-size: .92rem; }
+    .section { padding-block: clamp(2.6rem, 5vw, 4.35rem); }
+    .section h2 { color: var(--navy); font-size: clamp(1.75rem, 3.6vw, 2.55rem); line-height: 1.15; letter-spacing: -.035em; margin-bottom: 1.4rem; }
+    .section h3 { font-size: 1.13rem; line-height: 1.3; margin-bottom: .45rem; }
+    .section p, .section li { color: var(--muted); }
+    .steps { padding-left: 1.85rem; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1.3rem, 4vw, 3.35rem); margin-bottom: 0; }
+    .steps li { padding-left: .15rem; }
+    .steps li::marker { font-weight: 750; color: var(--blue); }
+    .steps h3 { color: var(--navy); }
+    .steps p { margin-bottom: 0; }
+    .support { background: var(--paper); border-block: 1px solid var(--line); }
+    .support .wrap { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.3fr); gap: 2.15rem clamp(2rem, 7vw, 6rem); }
+    .requirements { padding-left: 1.2rem; margin: 0; }
+    .requirements li { margin-bottom: .5rem; }
+    details { border-top: 1px solid #ccd9e7; }
+    details:last-child { border-bottom: 1px solid #ccd9e7; }
+    summary { padding-block: .85rem; color: var(--navy); font-weight: 700; cursor: pointer; }
+    details p { margin-bottom: .95rem; }
+    pre { padding: .8rem 1rem; border: 1px solid var(--line); border-radius: .45rem; background: white; color: var(--navy); overflow: auto; }
+    code { font-size: .93em; }
+    .footer { color: var(--muted); font-size: .92rem; }
+    @media (max-width: 48rem) {
+      .hero .wrap, .support .wrap { grid-template-columns: minmax(0, 1fr); }
+      .installer { max-width: 32rem; width: 100%; }
+      .steps { grid-template-columns: minmax(0, 1fr); }
+    }
+    @media (max-width: 28rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .download-row { align-items: flex-start; flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true">RC</span> Offline Report Card</a>
+      <nav aria-label="Page sections">
+        <a href="#install">Install</a>
+        <a href="#requirements">Requirements</a>
+        <a href="#help">Troubleshooting</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap">
+        <div>
+          <h1 id="title">Download Offline Report Card</h1>
+          <p class="lead">Enter scores and prepare school report cards on your Windows computer, even when the internet is down.</p>
+          <div class="download-row">
+            <a class="download" id="download" href="https://github.com/ZenkleusLimited/offline-report-card-releases/releases/latest/download/Offline-Report-Card-Setup.exe">Download for Windows</a>
+            <a class="all-releases" href="https://github.com/ZenkleusLimited/offline-report-card-releases/releases">Release notes and earlier versions</a>
+          </div>
+          <p id="release-status" class="releases-status" aria-live="polite" hidden></p>
+        </div>
+        <aside class="installer" aria-labelledby="installer-title">
+          <span class="file-mark" aria-hidden="true">.EXE</span>
+          <h2 id="installer-title">Windows x64 installer</h2>
+          <p><code>Offline-Report-Card-Setup.exe</code></p>
+          <dl class="details">
+            <dt>Platform</dt><dd>64-bit Windows</dd>
+            <dt class="release-version" hidden>Version</dt><dd id="release-version" class="release-version" hidden></dd>
+            <dt class="release-date" hidden>Published</dt><dd id="release-date" class="release-date" hidden></dd>
+            <dt class="release-size" hidden>Download size</dt><dd id="release-size" class="release-size" hidden></dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="install">
+      <div class="wrap">
+        <h2>Install or upgrade</h2>
+        <ol class="steps">
+          <li><h3>Download the installer</h3><p>Save the Windows installer from the link above. You can <a href="#verify-download">verify the file</a> before opening it.</p></li>
+          <li><h3>Run setup</h3><p>Open <code>Offline-Report-Card-Setup.exe</code> and follow the prompts. Use the same Windows account when upgrading an existing installation.</p></li>
+          <li><h3>Open Offline Report Card</h3><p>Launch the app from the Start menu. Follow school setup on a new installation or sign in to your existing school.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="section support">
+      <div class="wrap">
+        <section id="requirements" aria-labelledby="requirements-title">
+          <h2 id="requirements-title">What you need</h2>
+          <ul class="requirements">
+            <li>A Windows 10 or 11 computer with a 64-bit x64 processor.</li>
+            <li>Permission to install software on the computer.</li>
+            <li>Internet access for downloads, update checks, and online licence actions.</li>
+          </ul>
+        </section>
+        <section id="help" aria-labelledby="help-title">
+          <h2 id="help-title">Troubleshooting</h2>
+          <details>
+            <summary>How do I get a newer version?</summary>
+            <p>Open <strong>Settings → About</strong> in the app. Signed installations can check for signed updates. For a manual upgrade, close the app and run the latest installer under the same Windows account.</p>
+          </details>
+          <details>
+            <summary>What if Windows warns me about the installer?</summary>
+            <p>Some releases ship unsigned. Confirm that you downloaded the installer from the official GitHub releases repository and verify its checksum. If your school manages the computer, ask your IT administrator for help with its installation policy.</p>
+          </details>
+          <details id="verify-download">
+            <summary>How do I verify the download?</summary>
+            <p>Open PowerShell in the folder where you saved the installer. Run the command below and compare the result with the line for <code>Offline-Report-Card-Setup.exe</code> in the checksum file for the release you downloaded.</p>
+            <pre><code>Get-FileHash .\Offline-Report-Card-Setup.exe -Algorithm SHA256</code></pre>
+            <p><a href="https://github.com/ZenkleusLimited/offline-report-card-releases/releases/latest/download/SHA256SUMS.txt">Latest release checksums</a> · <a href="https://github.com/ZenkleusLimited/offline-report-card-releases/releases">Checksums for earlier releases</a></p>
+          </details>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <span>Offline Report Card by Zenkleus Limited</span>
+      <a href="https://github.com/ZenkleusLimited/offline-report-card-releases">Release repository on GitHub</a>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const status = document.getElementById('release-status');
+
+      function show(name, value) {
+        document.getElementById('release-' + name).textContent = value;
+        document.querySelectorAll('.release-' + name).forEach(element => { element.hidden = false; });
+      }
+
+      function noInstaller() {
+        const download = document.getElementById('download');
+        download.href = 'https://github.com/ZenkleusLimited/offline-report-card-releases/releases';
+        download.textContent = 'View available releases';
+        status.textContent = 'The latest stable installer is currently unavailable.';
+        status.hidden = false;
+      }
+
+      function openVerification() {
+        document.getElementById('verify-download').open = true;
+      }
+      function openLinkedVerification() {
+        if (window.location.hash === '#verify-download') openVerification();
+      }
+      openLinkedVerification();
+      window.addEventListener('hashchange', openLinkedVerification);
+      document.querySelector('a[href="#verify-download"]').addEventListener('click', openVerification);
+
+      fetch('https://api.github.com/repos/ZenkleusLimited/offline-report-card-releases/releases/latest', {
+        headers: { Accept: 'application/vnd.github+json' },
+        credentials: 'omit'
+      }).then(async response => {
+        if (response.status === 404) {
+          noInstaller();
+          return;
+        }
+        if (!response.ok) return;
+
+        const release = await response.json();
+        const asset = Array.isArray(release.assets)
+          && release.assets.find(file => file.name === 'Offline-Report-Card-Setup.exe' && file.state === 'uploaded');
+        if (!asset) {
+          noInstaller();
+          return;
+        }
+
+        if (typeof release.tag_name === 'string' && /^v\d+\.\d+\.\d+$/.test(release.tag_name)) {
+          show('version', release.tag_name);
+        }
+        if (typeof release.published_at === 'string') {
+          const published = new Date(release.published_at);
+          if (!Number.isNaN(published.valueOf())) {
+            show('date', new Intl.DateTimeFormat('en-GB', {
+              day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC'
+            }).format(published));
+          }
+        }
+        if (Number.isFinite(asset.size) && asset.size > 0) {
+          const amount = new Intl.NumberFormat('en-GB', { maximumFractionDigits: 1 }).format(asset.size / 1024 ** 2);
+          show('size', amount + ' MB');
+        }
+      }).catch(() => {
+        // The direct download and releases links remain usable without metadata.
+      });
+    })();
+  </script>
+</body>
+</html>
